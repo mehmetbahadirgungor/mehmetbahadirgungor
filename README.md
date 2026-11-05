@@ -21,7 +21,7 @@ A fitness and nutrition app released for **iOS and Android**, combining personal
 
 <sub><strong>Stack:</strong> Flutter · Dart · GetX · Firebase · Node.js · TypeScript · Python · Gemini</sub>
 
-<sub>Independent product · Private source · Currently in maintenance mode</sub>
+<sub>Independent product · Private source · Live on iOS and Android</sub>
 
 #### [OLLSTAR](https://ollstar.com/) — Creator & fan marketplace
 
