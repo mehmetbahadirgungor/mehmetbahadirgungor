@@ -2,7 +2,7 @@
 
 **Computer Engineering · Karadeniz Technical University**
 
-I build mobile and web products, focusing on thoughtful user experiences and reliable backend engineering.
+I build mobile and web products and contribute independently to open-source software, with a focus on cross-platform development, reliability, and regression testing.
 
 [LinkedIn](https://www.linkedin.com/in/mehmetbahadirgungor/) · [Athlor](https://athlor.fit/) · [OLLSTAR](https://ollstar.com/) · [Repositories](https://github.com/mehmetbahadirgungor?tab=repositories)
 
@@ -96,11 +96,19 @@ Python-based watch data extraction, structured CSV datasets, and Jupyter noteboo
 
 ### 03 / Open-source contributions
 
-**[flutter_cache_manager · PR #542](https://github.com/Baseflow/flutter_cache_manager/pull/542)** — **Merged**  
-Improved error handling for asynchronous cache metadata updates and database failures.
+Independent open-source contributor focused on Flutter tooling, cross-platform reliability, asynchronous error handling, and regression testing.
 
-**[flutter_slidable · PR #552](https://github.com/letsar/flutter_slidable/pull/552)** — **Open**  
-Proposed gesture improvements to prevent unintended sliding during diagonal scrolling.
+| Project / pull request | Contribution | Status |
+| :-- | :-- | :-- |
+| [Flutter SDK · #196037](https://github.com/flutter/flutter/pull/196037) | Preserved Chromium's live rolling log buffer for crash diagnostics and added regression tests covering runtime logs, buffer eviction, and retry isolation. | **Merged** |
+| [LocalSend · #3797](https://github.com/localsend/localsend/pull/3797) | Diagnosed a Linux desktop portal drag-and-drop race affecting Dolphin and integrated a compatible upstream dependency fix. | **Merged** |
+| [flutter_cache_manager · #542](https://github.com/Baseflow/flutter_cache_manager/pull/542) | Fixed unhandled asynchronous cache metadata errors and improved failure recovery, cleanup, and regression coverage. | **Merged** |
+| [flutter_cache_manager · #546](https://github.com/Baseflow/flutter_cache_manager/pull/546) | Proposed atomic JSON metadata persistence and safer cached-file replacement when writes fail. | Open |
+| [Open Food Facts / Smooth App · #7934](https://github.com/openfoodfacts/smooth-app/pull/7934) | Implemented last-used photo source recall while preserving explicit user preferences, with unit and widget tests. | Open |
+| [flutter_slidable · #552](https://github.com/letsar/flutter_slidable/pull/552) | Proposed gesture arbitration improvements to prevent accidental sliding during diagonal scrolling. | Closed without merge |
+| [Flutter SDK · #197555](https://github.com/flutter/flutter/pull/197555) | Follow-up proposal to add my name to the Flutter AUTHORS file. | Open |
+
+[All submitted pull requests](https://github.com/pulls?q=is%3Apr+author%3Amehmetbahadirgungor)
 
 ---
 
