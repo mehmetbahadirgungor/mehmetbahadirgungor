@@ -120,8 +120,6 @@ Independent open-source contributor focused on Flutter tooling, cross-platform r
 | **Backend & web** | Node.js, TypeScript, Python, NestJS, Django, Next.js |
 | **Data** | PostgreSQL, Supabase, web scraping |
 
-**Exploring:** Cybersecurity — an area of interest and ongoing learning, not yet represented by a project.
-
 ### 05 / Recognition
 
 **Engineering Project of the Year — Second-Year Category (2024–2025)**  
